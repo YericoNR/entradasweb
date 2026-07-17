@@ -1,0 +1,8 @@
+{
+  "id": "A000",
+  "nombre": "Invitado Demo",
+  "personas": 2,
+  "token": "DEMO001",
+  "confirmado": false,
+  "saludo": "Bienvenida"
+}

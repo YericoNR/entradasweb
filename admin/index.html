@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Invitaciones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div>
+        <p class="eyebrow">Invitation Studio</p>
+        <h1>Panel generador</h1>
+        <p class="muted">Arquitectura local, desacoplada y preparada para evolucionar a storage persistente.</p>
+      </div>
+
+      <div class="sidebar__actions">
+        <button class="btn btn--primary" id="connect-workspace">Seleccionar carpeta raiz</button>
+        <button class="btn" id="new-invite">Crear invitacion</button>
+        <button class="btn" id="import-json">Importar catalogo</button>
+        <button class="btn" id="export-json">Exportar catalogo</button>
+      </div>
+
+      <div class="helper-card">
+        <strong>Que hace cada accion</strong>
+        <p><strong>Seleccionar carpeta raiz:</strong> da permiso al navegador para crear carpetas reales como `invitaciones/A001/` dentro de este proyecto.</p>
+        <p><strong>Importar catalogo:</strong> carga un JSON con invitados y regenera sus carpetas.</p>
+        <p><strong>Exportar catalogo:</strong> descarga el listado actual de invitados como respaldo.</p>
+      </div>
+
+      <div class="stats" id="stats"></div>
+    </aside>
+
+    <main class="content">
+      <section class="toolbar">
+        <input id="search-input" type="search" placeholder="Buscar por nombre o ID">
+        <select id="sort-select">
+          <option value="created-desc">Mas recientes</option>
+          <option value="created-asc">Mas antiguos</option>
+          <option value="name-asc">Nombre A-Z</option>
+          <option value="name-desc">Nombre Z-A</option>
+        </select>
+      </section>
+
+      <section id="workspace-state" class="workspace-state">
+        Selecciona la carpeta raiz del proyecto para habilitar la generacion de invitaciones.
+      </section>
+
+      <section id="feedback-banner" class="feedback-banner feedback-banner--info">
+        Primero pulsa <strong>Seleccionar carpeta raiz</strong>. Sin ese permiso el navegador no puede crear carpetas ni archivos localmente.
+      </section>
+
+      <section id="invites-grid" class="invites-grid"></section>
+    </main>
+  </div>
+
+  <dialog id="invite-dialog" class="modal">
+    <form id="invite-form" class="modal__card">
+      <h2 id="dialog-title">Nueva invitacion</h2>
+      <label>
+        Nombre del invitado
+        <input name="nombre" required>
+      </label>
+      <label>
+        Personas autorizadas
+        <input name="personas" type="number" min="1" max="20" required>
+      </label>
+      <label>
+        Saludo
+        <select name="saludo">
+          <option value="Bienvenido">Bienvenido</option>
+          <option value="Bienvenida">Bienvenida</option>
+          <option value="Bienvenidos">Bienvenidos</option>
+        </select>
+      </label>
+      <menu class="modal__actions">
+        <button class="btn" type="button" id="cancel-dialog">Cancelar</button>
+        <button class="btn btn--primary" id="save-invite" type="submit">Guardar</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <input id="import-file" type="file" accept="application/json" hidden>
+
+  <script src="./vendor/qrious.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

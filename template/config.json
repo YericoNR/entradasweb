@@ -1,0 +1,134 @@
+{
+  "site": {
+    "title": "XV Jarley Leniss | Invitacion Premium"
+  },
+  "event": {
+    "badge": "XV Anos",
+    "title": "15 Anos",
+    "celebrant": "Jarley Leniss Valero Cadenas",
+    "dateTime": "2026-12-05T19:00:00-04:00",
+    "dateDisplay": "5 de diciembre de 2026",
+    "timeDisplay": "7:00 PM",
+    "location": {
+      "name": "Salon Imperial",
+      "address": "Av. Principal, Ciudad",
+      "mapUrl": "https://maps.google.com/"
+    }
+  },
+  "story": {
+    "hostMessage": "Jairo Valero y Dexa de Valero dan gracias a Dios por la vida de su hija y con gran orgullo te invitan a celebrar esta noche inolvidable."
+  },
+  "gallery": {
+    "title": "Una noche inspirada en seda, tinta y luz dorada",
+    "description": "Cada escena ha sido pensada para sentirse como una apertura cinematografica, con elegancia oriental, movimiento sutil y profundidad visual."
+  },
+  "countdown": {
+    "title": "La ceremonia comienza en",
+    "labels": {
+      "days": "dias",
+      "hours": "horas",
+      "minutes": "minutos",
+      "seconds": "segundos"
+    }
+  },
+  "dressCode": {
+    "title": "Elegancia imperial",
+    "description": "Vestimenta formal con siluetas refinadas, texturas suaves y acentos sobrios que armonicen con una velada ceremonial."
+  },
+  "gifts": {
+    "title": "Tu presencia es el mejor regalo",
+    "message": "Si deseas obsequiar algo adicional, podras entregarlo en un sobre el dia del evento."
+  },
+  "blessing": {
+    "title": "Una promesa de luz",
+    "verse": "\"Porque yo se los planes que tengo para ustedes\", afirma el Senor. \"Planes de bienestar y no de calamidad\". Jeremias 29:11"
+  },
+  "closing": {
+    "title": "Gracias por ser parte de este dia especial",
+    "message": "Tu presencia hara de esta celebracion un recuerdo eterno. Te esperamos."
+  },
+  "audio": {
+    "music": "./assets/audio/oriental-theme.mp3",
+    "sfxSeal": "./assets/audio/seal.wav",
+    "sfxPaper": "./assets/audio/paper.wav",
+    "sfxTransition": "./assets/audio/transition.wav"
+  },
+  "visuals": {
+    "backgrounds": {
+      "opening": "./assets/images/black-gold-particles.jpg",
+      "silk": "./assets/images/red-silk.jpg",
+      "paper": "./assets/images/japanese-paper.jpg",
+      "fog": "./assets/images/fog-background.jpg",
+      "parchment": "./assets/images/parchment-open.jpg",
+      "finale": "./assets/images/finale-cinematic.jpg"
+    },
+    "gallery": {
+      "hero": "./assets/images/portrait.jpg",
+      "mapPreview": "./assets/images/map-preview.jpg",
+      "dressCode": "./assets/images/dress-code.jpg",
+      "finale": "./assets/images/finale-verse.jpg"
+    }
+  },
+  "aiPrompts": [
+    {
+      "name": "Pergamino oriental abierto",
+      "prompt": "open oriental parchment, imperial japanese ceremonial scroll, red silk accents, gold foil trim, cinematic studio lighting, hyperreal materials, shallow depth of field, premium luxury texture, centered composition, ultra detailed, aspect ratio 16:9"
+    },
+    {
+      "name": "Pergamino oriental cerrado",
+      "prompt": "closed ceremonial japanese scroll with red silk ribbon, lacquer details, golden dust, dramatic chiaroscuro, hyperreal macro texture, premium cinematic composition, high detail, aspect ratio 4:5"
+    },
+    {
+      "name": "Sello imperial rojo",
+      "prompt": "imperial red wax seal, oriental emblem, embossed texture, glossy lacquer finish, cinematic rim light, black background, luxurious realism, ultra detailed, aspect ratio 1:1"
+    },
+    {
+      "name": "Seda roja",
+      "prompt": "flowing imperial red silk fabric, elegant folds, soft cinematic highlights, rich shadows, luxury textile realism, depth and motion, premium studio lighting, aspect ratio 16:9"
+    },
+    {
+      "name": "Fondo negro con particulas doradas",
+      "prompt": "deep black cinematic background with floating golden particles, volumetric light, elegant luxury atmosphere, subtle bloom, depth of field, premium digital art, aspect ratio 16:9"
+    },
+    {
+      "name": "Flores Sakura",
+      "prompt": "hyperreal cherry blossom petals, delicate sakura bloom, elegant lighting, soft pink tones, macro luxury detail, atmospheric depth, aspect ratio 3:2"
+    },
+    {
+      "name": "Rama de cerezo",
+      "prompt": "japanese cherry blossom branch, premium editorial style, floating petals, soft backlight, elegant focus falloff, aspect ratio 3:2"
+    },
+    {
+      "name": "Marco oriental",
+      "prompt": "ornate oriental frame, dark lacquer and gold leaf, ceremonial japanese motifs, premium luxury styling, isolated, hyperreal detail, aspect ratio 4:5"
+    },
+    {
+      "name": "Fondo de papel japones",
+      "prompt": "traditional japanese rice paper background, warm ivory tones, handcrafted texture, subtle ink wash, cinematic soft lighting, high detail, aspect ratio 16:9"
+    },
+    {
+      "name": "Sobre rojo chino",
+      "prompt": "luxury red chinese envelope, gold foil accents, elegant ceremonial presentation, dramatic studio lighting, hyperreal texture, aspect ratio 4:5"
+    },
+    {
+      "name": "Fondo con humo",
+      "prompt": "dark cinematic smoke background, volumetric haze, subtle red undertones, premium atmosphere, moody depth, aspect ratio 16:9"
+    },
+    {
+      "name": "Fondo con niebla",
+      "prompt": "ethereal fog background, golden light rays, elegant cinematic mist, deep blacks, subtle luxury mood, aspect ratio 16:9"
+    },
+    {
+      "name": "Dress code femenino",
+      "prompt": "elegant quinceanera guest outfit for woman, oriental luxury inspiration, refined formalwear, editorial fashion illustration, premium styling, aspect ratio 4:5"
+    },
+    {
+      "name": "Dress code masculino",
+      "prompt": "elegant quinceanera guest outfit for man, oriental luxury inspiration, refined tailoring, editorial fashion illustration, premium styling, aspect ratio 4:5"
+    },
+    {
+      "name": "Fondo final cinematografico",
+      "prompt": "cinematic finale background, black and crimson atmosphere, floating petals, golden particles, volumetric light, emotional luxury tone, aspect ratio 16:9"
+    }
+  ]
+}

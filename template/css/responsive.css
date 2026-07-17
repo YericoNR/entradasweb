@@ -1,0 +1,25 @@
+@media (max-width: 900px) {
+  .scene__inner {
+    padding: 1.4rem;
+    border-radius: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .scene {
+    padding: 1rem;
+  }
+
+  .seal-button {
+    width: 144px;
+    height: 144px;
+  }
+
+  .cta-row {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
